@@ -1,17 +1,17 @@
 #EXTM3U
 #EXTENC: UTF-8
-# Generated: 2026-12-04 13:51:38 UTC
-# Updated: 2026-12-04 13:51:38
+# Generated: 2026-12-05 06:52:12 UTC
+# Updated: 2026-12-05 06:52:12
 # Title: 央视频道
-# Total Channels: 65
+# Total Channels: 67
 # For personal testing only.
 
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="央视频道",CGTN记录 # Tier:A Score:10
-https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-name="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" group-title="央视频道",CGTN法语 # Tier:A Score:10
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://live.fanmingming.cn/tv/CGTN.png" group-title="央视频道",CGTN英语 # Tier:A Score:10
 http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="央视频道",CGTN记录 # Tier:A Score:10
+https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-01咪咕" tvg-logo="https://epg.112114.xyz/logo/CCTV1%20%E7%BB%BC%E5%90%88HD.png" group-title="🍉┃咪咕频道",CCTV-01咪咕 # Tier:A Score:9
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476879.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-02咪咕" tvg-logo="https://epg.112114.xyz/logo/CCTV2%20%E8%B4%A2%E7%BB%8FHD.png" group-title="🍉┃咪咕频道",CCTV-02咪咕 # Tier:A Score:9
@@ -88,28 +88,32 @@ https://php.jdshipin.com/TVOD/iptv.php?id=cctv17
 https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 #EXTINF:-1 tvg-id="CETV-2" tvg-name="CETV-2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-2.png" group-title="🍓┃央视频道",CETV-2 # Tier:A Score:8
 https://my9.ltd/tv/migu/?pid=923287211
-#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-3 综艺" tvg-logo="https://epg.112114.xyz/logo/CCTV-3%20%E7%BB%BC%E8%89%BA.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-3 综艺 # Tier:A Score:8
-https://yshipin.pages.dev/play/cctv3
 #EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-1 综合" tvg-logo="https://epg.112114.xyz/logo/CCTV-1%20%E7%BB%BC%E5%90%88.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-1 综合 # Tier:A Score:8
 https://yshipin.pages.dev/play/cctv1
-#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-4 中文国际" tvg-logo="https://epg.112114.xyz/logo/CCTV-4%20%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-4 中文国际 # Tier:A Score:8
-https://yshipin.pages.dev/play/cctv4
+#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-3 综艺" tvg-logo="https://epg.112114.xyz/logo/CCTV-3%20%E7%BB%BC%E8%89%BA.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-3 综艺 # Tier:A Score:8
+https://yshipin.pages.dev/play/cctv3
+#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-7 国防军事" tvg-logo="https://epg.112114.xyz/logo/CCTV-7%20%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-7 国防军事 # Tier:A Score:8
+https://yshipin.pages.dev/play/cctv7
+#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-2 财经 (备用)" tvg-logo="https://epg.112114.xyz/logo/CCTV-2%20%E8%B4%A2%E7%BB%8F%20(%E5%A4%87%E7%94%A8).png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-2 财经 (备用) # Tier:A Score:8
+https://yshipin.pages.dev/play/cctv2?src=ysptp
+#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-10 科教" tvg-logo="https://epg.112114.xyz/logo/CCTV-10%20%E7%A7%91%E6%95%99.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-10 科教 # Tier:A Score:8
+https://yshipin.pages.dev/play/cctv10
 #EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-3 综艺 (备用)" tvg-logo="https://epg.112114.xyz/logo/CCTV-3%20%E7%BB%BC%E8%89%BA%20(%E5%A4%87%E7%94%A8).png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-3 综艺 (备用) # Tier:A Score:8
 https://yshipin.pages.dev/play/cctv3?src=ysptp
-#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-4 中文国际 (备用)" tvg-logo="https://epg.112114.xyz/logo/CCTV-4%20%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85%20(%E5%A4%87%E7%94%A8).png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-4 中文国际 (备用) # Tier:A Score:8
-https://yshipin.pages.dev/play/cctv4?src=ysptp
 #EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-8 电视剧 (备用)" tvg-logo="https://epg.112114.xyz/logo/CCTV-8%20%E7%94%B5%E8%A7%86%E5%89%A7%20(%E5%A4%87%E7%94%A8).png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-8 电视剧 (备用) # Tier:A Score:8
 https://yshipin.pages.dev/play/cctv8?src=ysptp
-#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-17 农业农村" tvg-logo="https://epg.112114.xyz/logo/CCTV-17%20%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-17 农业农村 # Tier:A Score:8
-https://yshipin.pages.dev/play/cctv17
+#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV-17 农业农村 (备用)" tvg-logo="https://epg.112114.xyz/logo/CCTV-17%20%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%20(%E5%A4%87%E7%94%A8).png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV-17 农业农村 (备用) # Tier:A Score:8
+https://yshipin.pages.dev/play/cctv17?src=ysptp
 #EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CGTN 阿拉伯语" tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E9%98%BF%E6%8B%89%E4%BC%AF%E8%AF%AD.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CGTN 阿拉伯语 # Tier:A Score:8
 https://yshipin.pages.dev/play/cgtnar
+#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CGTN 英语 (备用)" tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E8%8B%B1%E8%AF%AD%20(%E5%A4%87%E7%94%A8).png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CGTN 英语 (备用) # Tier:A Score:8
+https://yshipin.pages.dev/play/cgtn?src=ysptp
 #EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CGTN 俄语 (备用)" tvg-logo="https://epg.112114.xyz/logo/CGTN%20%E4%BF%84%E8%AF%AD%20(%E5%A4%87%E7%94%A8).png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CGTN 俄语 (备用) # Tier:A Score:8
 https://yshipin.pages.dev/play/cgtnru?src=ysptp
-#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV 第一剧场" tvg-logo="https://epg.112114.xyz/logo/CCTV%20%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV 第一剧场 # Tier:A Score:8
-https://yshipin.pages.dev/play/cctvdyjc
 #EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV 怀旧剧场" tvg-logo="https://epg.112114.xyz/logo/CCTV%20%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV 怀旧剧场 # Tier:A Score:8
 https://yshipin.pages.dev/play/cctvhjjc
+#EXTINF:-1 group-title="🇨🇳央卫视频道❷" tvg-name="CCTV 风云剧场" tvg-logo="https://epg.112114.xyz/logo/CCTV%20%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV 风云剧场 # Tier:A Score:8
+https://yshipin.pages.dev/play/cctvfyjc
 #EXTINF:-1 group-title="🇲🇴澳门频道[海外收看]" tvg-name="CCTV1港澳版" tvg-logo="https://epg.112114.xyz/logo/CCTV1%E6%B8%AF%E6%BE%B3%E7%89%88.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV1港澳版 # Tier:A Score:9
 https://globallive.tdm.com.mo/cgtn/cgtn71/playlist.m3u8
 #EXTINF:-1 group-title="🇺🇸美国直播" tvg-name="CGTN" tvg-logo="https://epg.112114.xyz/logo/CGTN.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CGTN # Tier:A Score:9
@@ -129,9 +133,9 @@ https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mp
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-04咪咕" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-04咪咕.png" group-title="🍉┃咪咕频道",CCTV-04咪咕 # Tier:B Score:5
 http://173.208.212.130:8181/720p/cctv4.m3u8
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17咪咕" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17咪咕.png" group-title="🍉┃咪咕频道",CCTV-17咪咕 # Tier:B Score:5
-http://204.12.221.218:8181/3m1080p/cctv17.m3u8
+http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CETV-4" tvg-name="CETV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-4.png" group-title="🍓┃央视频道",CETV-4 # Tier:B Score:5
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv4
+http://38.75.136.137:98/gslb/dsdqpub/cetv4.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="💰┃付费频道",央视台球 # Tier:B Score:5
 http://204.12.221.218:8181/3m1080p/ystq.m3u8
 #EXTINF:-1 group-title="🇨🇳央卫视频道❹" tvg-name="CCTV5＋" tvg-logo="https://epg.112114.xyz/logo/CCTV5%EF%BC%8B.png" epg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz",CCTV5＋ # Tier:C Score:4
